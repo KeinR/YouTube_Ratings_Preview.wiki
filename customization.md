@@ -54,7 +54,7 @@ Change color to blue when percent is above 60% but to yellow if it's above 80%:
 
 Change color to pink except when percent is 60-70%, in which case change color to (HEX color) #3E7FA6:
 
-`>=0:pink;>=60:#3E7FA6;>70:#3E7FA6;`
+`>=0:pink;>=60:#3E7FA6;>70:pink;`
 
 Set color for when likes and dislikes are unavailable to (HEX color) #6F20B8:
 
