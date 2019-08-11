@@ -1,10 +1,6 @@
 # Settings
 Access settings by going to YouTube and clicking on the extension icon. After saving your changes, you must re-load the page for them to take effect. Settings are stored locally, so they are not synced across devices and installations. If you mess up, simply click the button "Reset to default" to have all the fields filled out with the default, then click save.
 
-### Refresh rate
-The script by default will check for videos that don't have their ratings displaying every 500 milliseconds.
-In the drop down, you can change this manually (in milliseconds). Increasing the refresh rate is recommended if you have an unusually slow computer.
-
 ### Disable auto-ratings
 This essentially disables the script to where it will only run when you select a video using the context menu option. This is obviously not recommended, but if you have an extremely slow computer or just want to get the like ratio of certain videos, you should check this. For the majority of users though, it should remain un-checked.
 
