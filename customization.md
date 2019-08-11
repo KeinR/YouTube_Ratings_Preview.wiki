@@ -1,8 +1,8 @@
 # Settings
-Access settings by going to YouTube and clicking on the extension icon. After saving your changes, you must re-load the page for them to take effect. Settings are stored locally, so they are not synced across devices and installations.
+Access settings by going to YouTube and clicking on the extension icon. After saving your changes, you must re-load the page for them to take effect. Settings are stored locally, so they are not synced across devices and installations. If you mess up, simply click the button "Reset to default" to have all the fields filled out with the default, then click save.
 
 ### Refresh rate
-The script by default will check for videos that don't have their ratings displaying every 2000 milliseconds.
+The script by default will check for videos that don't have their ratings displaying every 500 milliseconds.
 In the drop down, you can change this manually (in milliseconds).
 
 ### Disable auto-ratings
@@ -44,7 +44,7 @@ For **not unavailable**, substitute both operator & style with "$". Not availabl
 
 **style**: what to do with the text. You can specify a CSS color variable (like above) or specify a HEX color if you want to simply change the color. However, if you are familiar with CSS, you can specify CSS in brackets []. Remember proper syntax! This is not recommended for the casual user.
 
-**Note**: The global default is gray. So if you remove all specifications, the percentages will simply show up as gray.
+**Note**: The global default is gray. So if you remove all specifications, the percentages will simply show up as gray. Also, syntax error detection is quite primitive, so you have to be careful with syntax.
 
 _Examples_:
 
