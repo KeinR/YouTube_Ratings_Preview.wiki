@@ -1,0 +1,65 @@
+# Settings
+Access settings by going to YouTube and clicking on the extension icon. After saving your changes, you must re-load the page for them to take effect. Settings are stored locally, so they are not synced across devices and installations.
+
+### Refresh rate
+The script by default will check for videos that don't have their ratings displaying every 2000 milliseconds.
+In the drop down, you can change this manually (in milliseconds).
+
+### Disable auto-ratings
+This essentially disables the script to where it will only run when you select a video using the tooltip. This is obviously not recommended, but if you have an extremely slow computer or just want to get the like ratio of certain videos, you should check this. For the majority of you though, it should remain un-checked.
+
+### Rules
+This is where you can specify the color-coding of the ratings as they're displayed.
+By default, the setting is:
+
+`>=0:darkred;>60:red;>80:yellow;>90:lightgreen,>95:green;>=99%:[border: yellow 1px solid;];$:lightblue;`
+
+When given to the script, this translates to:
+
+0-60% = dark red,
+
+60.1-80% = red,
+
+80.1-90% = yellow,
+
+90.1-95% = light green,
+
+95.1-100% = green,
+
+99-100% = yellow border,
+
+not unavailable = light blue.
+
+The reason not all of them are dark red is because the later arguments overwrite the earlier ones.
+
+Breakdown of the syntax:
+
+<**operator**><**value**>:<**style**>;
+
+For **not unavailable**, substitute both operator & style with "$". Not available refers to when the likes & dislikes aren't available, usually due to them being turned off by the video owner.
+
+**operator**: can be either "<", ">", "<=", ">=". Determines when to apply the _style_.
+
+**value**: the percentage value (omit the percent sign "%").
+
+**style**: what to do with the text. You can specify a CSS color variable (like above) or specify a HEX color if you want to simply change the color. However, if you are familiar with CSS, you can specify CSS in brackets []. Remember proper syntax! This is not recommended for the casual user.
+
+**Note**: The global default is gray. So if you remove all specifications, the percentages will simply show up as gray.
+
+_Examples_:
+
+Change color to blue when percent is above 60% but to yellow if it's above 80%:
+
+`>60:blue;>80:yellow;`
+
+Change color to pink except when percent is 60-70%, in which case change color to (HEX color) #3E7FA6:
+
+`>=0:pink;>=60:#3E7FA6;>70:#3E7FA6;`
+
+Set color for when likes and dislikes are unavailable to (HEX color) #6F20B8:
+
+`$:#6F20B8`
+
+Set a red border and a white background for when the percentage is at or below 30% (CSS):
+
+`<=30:[border: 1px red solid;background-color: white]`
