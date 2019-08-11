@@ -65,4 +65,4 @@ Set color for when likes and dislikes are unavailable to (HEX color) #6F20B8:
 
 Set a red border and a white background for when the percentage is at or below 30% (CSS):
 
-`<=30:[border: 1px red solid;background-color: white]`
+`<=30:[border: 1px red solid;background-color: white];`
