@@ -12,7 +12,7 @@ This essentially disables the script to where it will only run when you select a
 This is where you can specify the color-coding of the ratings as they're displayed.
 By default, the setting is:
 
-`>=0:darkred;>60:red;>80:yellow;>90:lightgreen;>95:green;>=99%:[border: yellow 1px solid;];$:lightblue;`
+`>=0:darkred;>60:red;>80:yellow;>90:lightgreen;>95:green;>=99:[border: yellow 1px solid;];$:lightblue;`
 
 When given to the script, this translates to:
 
