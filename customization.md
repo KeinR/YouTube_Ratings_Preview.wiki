@@ -6,7 +6,7 @@ The script by default will check for videos that don't have their ratings displa
 In the drop down, you can change this manually (in milliseconds). Increasing the refresh rate is recommended if you have an unusually slow computer.
 
 ### Disable auto-ratings
-This essentially disables the script to where it will only run when you select a video using the context menu option. This is obviously not recommended, but if you have an extremely slow computer or just want to get the like ratio of certain videos, you should check this. For the majority of you though, it should remain un-checked.
+This essentially disables the script to where it will only run when you select a video using the context menu option. This is obviously not recommended, but if you have an extremely slow computer or just want to get the like ratio of certain videos, you should check this. For the majority of users though, it should remain un-checked.
 
 ### Custom styles
 This enables custom styling of the displayed like-ratio data via the below rule set. It is important to note that this is more resource-intensive, ergo it's disabled by default.
