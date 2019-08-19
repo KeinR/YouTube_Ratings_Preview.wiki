@@ -35,7 +35,7 @@ Breakdown of the syntax:
 
 <**operator**><**value**>:<**style**>;
 
-For **not unavailable**, substitute both operator & value with "$". Not available refers to when the likes & dislikes aren't available, usually due to them being turned off by the video owner.
+For **not available**, substitute both operator & value with "$". Not available refers to when the likes & dislikes aren't available, usually due to them being turned off by the video owner.
 
 **operator**: can be either "<", ">", "<=", ">=". Determines when to apply the _style_.
 
