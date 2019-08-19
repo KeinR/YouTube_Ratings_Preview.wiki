@@ -41,7 +41,7 @@ For **not available**, substitute both operator & value with "$". Not available 
 
 **value**: the percentage value (omit the percent sign "%").
 
-**style**: what to do with the text. You can specify a CSS color variable (like above) or specify a HEX color if you want to simply change the color. However, if you are familiar with CSS, you can specify CSS in brackets []. Remember proper syntax! This is not recommended for the casual user.
+**style**: what to do with the text. You can specify a [CSS color name](https://www.w3schools.com/cssref/css_colors.asp) (like above) or specify a HEX color if you want to simply change the color. However, if you are familiar with CSS, you can specify CSS in brackets []. Remember proper syntax! This is not recommended for the casual user.
 
 **Note**: The global default is gray. So if you remove all specifications, the percentages will simply show up as gray. Also, syntax error detection is quite primitive, so you have to be careful with syntax.
 
