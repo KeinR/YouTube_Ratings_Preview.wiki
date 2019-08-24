@@ -37,7 +37,7 @@ Breakdown of the syntax:
 
 For **not available**, substitute both operator & value with "$". Not available refers to when the likes & dislikes aren't available, usually due to them being turned off by the video owner.
 
-For **applying a color/style to all**, substitute both operator & value with "*". This is ideally used for setting a constant style, like a background.
+For **applying a color/style to all**, substitute both operator & value with "*". This will append a CSS STYLE to everything. To do colors you must use CSS. This will override the factory default (black bg, etc.), and will itself be overridden by any other style applied via the conventional rules.
 
 **operator**: can be either "<", ">", "<=", ">=". Determines when to apply the _style_.
 
@@ -66,3 +66,7 @@ Set color for when likes and dislikes are unavailable to (HEX color) #6F20B8:
 Set a red border and a white background for when the percentage is at or below 30% (CSS):
 
 `<=30:[border: 1px red solid;background-color: white];`
+
+Append a purple dotted border to all, but override that with a solid border when rating is above 80%.
+
+`*:[border: 1px purple dashed];>80:[border-style: solid];`
