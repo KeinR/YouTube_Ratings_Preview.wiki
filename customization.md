@@ -37,6 +37,8 @@ Breakdown of the syntax:
 
 For **not available**, substitute both operator & value with "$". Not available refers to when the likes & dislikes aren't available, usually due to them being turned off by the video owner.
 
+For **applying a color/style to all**, substitute both operator & value with "*". This is ideally used for setting a constant style, like a background.
+
 **operator**: can be either "<", ">", "<=", ">=". Determines when to apply the _style_.
 
 **value**: the percentage value (omit the percent sign "%").
@@ -44,6 +46,8 @@ For **not available**, substitute both operator & value with "$". Not available 
 **style**: what to do with the text. You can specify a [CSS color name](https://www.w3schools.com/cssref/css_colors.asp) (like above) or specify a HEX color if you want to simply change the color. However, if you are familiar with CSS, you can specify CSS in brackets []. Remember proper syntax! This is not recommended for the casual user.
 
 **Note**: The global default is gray. So if you remove all specifications, the percentages will simply show up as gray. Also, syntax error detection is quite primitive, so you have to be careful with syntax.
+
+And yes, **white space is indeed allowed.**
 
 _Examples_:
 
