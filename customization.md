@@ -61,7 +61,7 @@ Change color to pink except when percent is 60-70%, in which case change color t
 
 Set color for when likes and dislikes are unavailable to (HEX color) #6F20B8:
 
-`$:#6F20B8`
+`$:#6F20B8;`
 
 Set a red border and a white background for when the percentage is at or below 30% (CSS):
 
