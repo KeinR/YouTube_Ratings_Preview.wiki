@@ -37,7 +37,7 @@ Breakdown of the syntax:
 
 For **not available**, substitute both operator & value with "$". Not available refers to when the likes & dislikes aren't available, usually due to them being turned off by the video owner.
 
-For **applying a color/style to all**, substitute both operator & value with "*". This will append a CSS STYLE to everything. To do colors you must use CSS. This will override the factory default (black bg, etc.), and will itself be overridden by any other style applied via the conventional rules.
+For **appending color/style to all**, substitute both operator & value with "*". This will append a CSS STYLE to everything. To do colors you must use CSS. This will override the factory default (black bg, etc.), and will itself be overridden by any other style applied via the conventional rules.
 
 **operator**: can be either "<", ">", "<=", ">=". Determines when to apply the _style_.
 
